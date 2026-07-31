@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Privacy Policy — Scrib Notes</title>
+  <meta name="description" content="Privacy Policy for Scrib Notes. Your notes, reminders, and feed stay on your device." />
+  <meta name="theme-color" content="#eef3f0" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-nav.png" width="36" height="36" alt="" />
+        Scrib Notes
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#how-to">How to use</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a class="nav-cta" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">Get the app</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <ul>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#how-to">How to use</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">Get the app</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="legal-page wrap">
+    <h1>Privacy Policy for Scrib Notes</h1>
+    <p class="legal-meta">Last Updated: July 25, 2026</p>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>This Privacy Policy explains how Scrib Notes (“we,” “us,” or “the app”) handles information when you use Scrib Notes on iOS. Scrib Notes is designed so that your everyday notes, reminders, groups, feed items, and settings stay on your device. We do not run Scrib Notes user accounts, and we do not operate Scrib Notes servers that receive or store your note, reminder, or feed content.</p>
+    </section>
+
+    <section>
+      <h2>2. Summary</h2>
+      <p>In plain terms:</p>
+      <ul>
+        <li>Most of your content is stored only on your iPhone (and related on-device App Group storage used by the Share extension and article cache).</li>
+        <li>Scrib Notes does not sell your data, show ads, or include third-party analytics or advertising SDKs.</li>
+        <li>Reminders use local notifications on your device—not Scrib Notes push servers.</li>
+        <li>AI Generate is optional. Only if you tap it and provide your own API key does Scrib Notes send a limited prompt (interests, custom topics, and recent Feed titles/links) to Anthropic or OpenAI.</li>
+        <li>Opening shared article links may fetch those pages and images from the websites you shared.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Information You Provide (Stored on Your Device)</h2>
+      <p>Scrib Notes stores the information you enter or generate while using the app on your device, including:</p>
+      <ul>
+        <li>Scribs: note text, creation time, and optional group membership.</li>
+        <li>Groups: names, order, and collapsed/expanded state.</li>
+        <li>Reminders: reminder text, primary scheduled time, optional secondary (earlier) time, and related identifiers.</li>
+        <li>Done / Completed: finished scribs, completed reminders, and feed items you mark as read.</li>
+        <li>Feed items: shared text and/or URLs, timestamps, and whether an item was AI-generated.</li>
+        <li>Cached article content for offline-friendly reading.</li>
+        <li>Feed interests, custom topics, preferences, and local statistics.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Where Data Is Stored</h2>
+      <p>On-device storage includes app Documents files and an App Group container used for the feed, Share extension, and article cache. API key secrets are stored in the iOS Keychain. Preferences are stored in UserDefaults. We do not have remote access to these stores.</p>
+    </section>
+
+    <section>
+      <h2>5. Information That May Leave Your Device</h2>
+      <p>Scrib Notes does not upload your scribs, groups, reminders, completed items, statistics, or API keys to a Scrib Notes backend. Information may leave your device only in these cases:</p>
+      <ul>
+        <li><strong>AI Generate (optional, user-initiated):</strong> When you tap AI Generate, Scrib Notes sends a request to Anthropic or OpenAI using the API key you stored. The prompt may include interests, custom topics, today’s date context, and recent Feed titles or URLs. Your scribs, groups, and reminders are not included.</li>
+        <li><strong>Article fetching:</strong> Opening a shared link may download the page and images from that third-party site.</li>
+        <li><strong>Opening links:</strong> Choosing an original article may open Safari or another browser.</li>
+        <li><strong>Apple / App Store:</strong> Distribution and updates are handled under Apple’s Privacy Policy.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. API Keys and AI Providers</h2>
+      <p>If you use AI Generate, you provide your own Anthropic or OpenAI API key. Keys are stored in the iOS Keychain and are sent only to the provider you selected when you generate content. Your relationship with those providers is governed by their terms and privacy policies.</p>
+    </section>
+
+    <section>
+      <h2>7. Notifications</h2>
+      <p>Reminders schedule and deliver alerts locally with Apple’s UserNotifications framework. Scrib Notes does not operate a remote push notification service.</p>
+    </section>
+
+    <section>
+      <h2>8. Share Extension</h2>
+      <p>The Scrib Notes Share extension lets you send text or web links from other apps into your Feed. Shared items are written into the on-device App Group feed store. The extension does not send that content to Scrib Notes servers.</p>
+    </section>
+
+    <section>
+      <h2>9. What We Do Not Do</h2>
+      <ul>
+        <li>Require creation of a Scrib Notes account or password.</li>
+        <li>Sell your personal information.</li>
+        <li>Show in-app advertising.</li>
+        <li>Include third-party advertising or analytics SDKs.</li>
+        <li>Provide cloud sync or an in-app export/backup product.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>10. Managing and Deleting Your Data</h2>
+      <ul>
+        <li>Delete individual scribs, groups, reminders, feed items, or Done entries in the app.</li>
+        <li>Settings → Delete All Completed removes completed history.</li>
+        <li>Settings → Delete All Scribs &amp; Reminders removes active scribs, groups, and timed reminders.</li>
+        <li>Settings → Clear App Data removes local stores, feed data, article caches, statistics, AI preferences, Keychain API keys used by Scrib Notes, and clears local notifications.</li>
+        <li>Uninstalling Scrib Notes removes the app’s data under normal iOS behavior.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>11. Children</h2>
+      <p>Scrib Notes is not directed to children under 13, and we do not knowingly collect personal information from children under 13 through Scrib Notes accounts—because Scrib Notes has no account registration.</p>
+    </section>
+
+    <section>
+      <h2>12. Changes</h2>
+      <p>We may update this Privacy Policy. The “Last Updated” date at the top will change when we do. Continued use after an update means you accept the revised policy.</p>
+    </section>
+
+    <section>
+      <h2>13. Contact Us</h2>
+      <p>Questions about this Privacy Policy: support@example.com.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__bottom">
+      <span>© <span id="year">2026</span> Scrib Notes</span>
+      <span><a href="index.html">Home</a> · <a href="terms.html">Terms of Use</a></span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

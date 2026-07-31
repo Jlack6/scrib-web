@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Scrib Notes — Notes that stay organized</title>
+  <meta name="description" content="Scrib Notes is a private iPhone productivity app for notes, natural-language reminders, a read-later feed with AI digests, and a Done history — all on your device." />
+  <meta name="theme-color" content="#eef3f0" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:title" content="Scrib Notes" />
+  <meta property="og:description" content="Notes, reminders, read-later, and Done — private on your device." />
+  <meta property="og:image" content="assets/logo-512.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo-nav.png" width="36" height="36" alt="" />
+        Scrib Notes
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-to">How to use</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a class="nav-cta" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">Get the app</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-to">How to use</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">Get the app</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <div class="hero__brand-row">
+            <img src="assets/logo-512.png" width="64" height="64" alt="Scrib Notes app icon" />
+            <span class="hero__brand-name">Scrib Notes</span>
+          </div>
+          <h1>Notes that stay organized</h1>
+          <p class="lede">Groups, natural-language reminders, a read-later feed, and Done — private on your iPhone.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" id="download" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">
+              Download on the App Store
+            </a>
+            <a class="btn btn--ghost" href="#features">See features</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="false">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <img src="assets/screenshots/scrib.png" width="780" height="1688" alt="Scrib Notes Scrib tab with grouped notes and one-tap Done buttons" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap privacy-strip reveal" id="privacy">
+      <div class="privacy-strip__inner">
+        <p><strong>Private. On your device.</strong> No Scrib Notes account, no ads, no analytics SDKs. Your tabs, your keys, your data.</p>
+        <div class="pill-row">
+          <span class="pill">On-device storage</span>
+          <span class="pill">Local reminders</span>
+          <span class="pill">Your own AI keys</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="wrap tabs-overview reveal" id="features" aria-labelledby="features-heading">
+      <p class="eyebrow">Five tabs</p>
+      <h2 id="features-heading">Everything in one place</h2>
+      <p class="lede">Jump between Scrib, Reminders, Done, Feed, and Settings — or hide the tabs you don’t need.</p>
+      <div class="tabs-overview__grid">
+        <a class="tab-chip" href="#scrib">
+          <span class="tab-chip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          </span>
+          <strong>Scrib</strong>
+          <span>Notes &amp; groups</span>
+        </a>
+        <a class="tab-chip" href="#reminders">
+          <span class="tab-chip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>
+          </span>
+          <strong>Reminders</strong>
+          <span>Timed alerts</span>
+        </a>
+        <a class="tab-chip" href="#done">
+          <span class="tab-chip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <strong>Done</strong>
+          <span>Completed by day</span>
+        </a>
+        <a class="tab-chip" href="#feed">
+          <span class="tab-chip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="14" height="16" rx="2"/><path d="M7 8h14"/><path d="M7 12h14"/><path d="M7 16h10"/></svg>
+          </span>
+          <strong>Feed</strong>
+          <span>Read later + AI</span>
+        </a>
+        <a class="tab-chip" href="#settings">
+          <span class="tab-chip__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+          </span>
+          <strong>Settings</strong>
+          <span>Tabs, AI, data</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="Feature details">
+      <article class="feature reveal" id="scrib">
+        <div class="feature__copy">
+          <p class="eyebrow">Scrib</p>
+          <h2>Notes that stay organized</h2>
+          <p class="lede">Groups, drag-and-drop, and Done in one tap.</p>
+          <ol class="how-list">
+            <li>
+              <span class="how-list__step">1</span>
+              <p><strong>Add a note</strong>Tap the blue + button, write your scrib, and save. Notes show a timestamp and sort newest-first by default.</p>
+            </li>
+            <li>
+              <span class="how-list__step">2</span>
+              <p><strong>Organize with groups</strong>Create named groups like Weekend Plans or Work. Drag notes between groups, or drop them in Ungrouped.</p>
+            </li>
+            <li>
+              <span class="how-list__step">3</span>
+              <p><strong>Finish in one tap</strong>Hit Done on any note to send it to the Done tab. Use Sort and Edit when you need to reorder or clean up.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="feature__shot">
+          <img src="assets/screenshots/scrib.png" width="780" height="1688" alt="Scrib tab showing grouped notes with colorful Done buttons" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="feature feature--flip reveal" id="reminders">
+        <div class="feature__copy">
+          <p class="eyebrow">Reminders</p>
+          <h2>Reminders that understand you</h2>
+          <p class="lede">Type naturally — or fine-tune the time anytime.</p>
+          <ol class="how-list">
+            <li>
+              <span class="how-list__step">1</span>
+              <p><strong>Write what and when</strong>Tap + and type something like “Pick up groceries at 5 PM.” Scrib Notes parses natural language phrases such as “tomorrow at 9 AM” or “in 30 minutes.”</p>
+            </li>
+            <li>
+              <span class="how-list__step">2</span>
+              <p><strong>Add an early alert</strong>Optionally schedule a secondary reminder before the main time so you get a heads-up.</p>
+            </li>
+            <li>
+              <span class="how-list__step">3</span>
+              <p><strong>Reschedule or finish</strong>Tap the clock to change the time. Tap Done when you’re finished — alerts stay on your device via local notifications.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="feature__shot">
+          <img src="assets/screenshots/reminders.png" width="780" height="1688" alt="Reminders tab with natural language tasks and early alert tags" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="feature reveal" id="done">
+        <div class="feature__copy">
+          <p class="eyebrow">Done</p>
+          <h2>Feel finished</h2>
+          <p class="lede">Completed by day. Undo sends items back.</p>
+          <ol class="how-list">
+            <li>
+              <span class="how-list__step">1</span>
+              <p><strong>Browse by date</strong>Open Done to see finished scribs, reminders, and articles you marked as read, grouped under each day.</p>
+            </li>
+            <li>
+              <span class="how-list__step">2</span>
+              <p><strong>Spot reminder history</strong>Items that had alerts keep a Reminder tag so you can tell timed tasks apart from plain notes.</p>
+            </li>
+            <li>
+              <span class="how-list__step">3</span>
+              <p><strong>Undo anytime</strong>Tap Undo to restore an item to Scrib, Reminders, or Feed — whichever place it came from.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="feature__shot">
+          <img src="assets/screenshots/done.png" width="780" height="1688" alt="Completed tab listing finished items by day with Undo buttons" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="feature feature--flip reveal" id="feed">
+        <div class="feature__copy">
+          <p class="eyebrow">Feed</p>
+          <h2>Save now. Read later.</h2>
+          <p class="lede">Share from Safari — or generate an AI digest.</p>
+          <ol class="how-list">
+            <li>
+              <span class="how-list__step">1</span>
+              <p><strong>Share into Scrib Notes</strong>From Safari or other apps, use the share sheet and pick Scrib Notes. Links and text land in your Feed.</p>
+            </li>
+            <li>
+              <span class="how-list__step">2</span>
+              <p><strong>Read offline-friendly</strong>Tap an article to open the in-app reader. When you’re done, Mark as Read moves it to Done.</p>
+            </li>
+            <li>
+              <span class="how-list__step">3</span>
+              <p><strong>AI Generate (optional)</strong>Tap the sparkles control to build a digest from your Feed interests. You supply your own Claude or ChatGPT API key — notes and reminders stay out of the prompt.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="feature__shot">
+          <img src="assets/screenshots/feed.png" width="780" height="1688" alt="Feed tab with saved articles and an AI Digest item" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="feature reveal" id="settings">
+        <div class="feature__copy">
+          <p class="eyebrow">Settings</p>
+          <h2>Your tabs, your keys, your data</h2>
+          <p class="lede">Tune AI, feed interests, and which tabs appear.</p>
+          <ol class="how-list">
+            <li>
+              <span class="how-list__step">1</span>
+              <p><strong>AI Settings</strong>Choose Claude or ChatGPT, pick a model, and store API keys in the iOS Keychain. Customize the AI prompt template if you want.</p>
+            </li>
+            <li>
+              <span class="how-list__step">2</span>
+              <p><strong>Feed interests</strong>Toggle topics like Technology or Business, or add custom topics used when you tap AI Generate.</p>
+            </li>
+            <li>
+              <span class="how-list__step">3</span>
+              <p><strong>Tabs &amp; cleanup</strong>Show or hide Scrib, Reminders, and Feed. Pick your main launch screen. Delete completed items or clear all local app data when you need a reset.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="feature__shot">
+          <img src="assets/screenshots/settings.png" width="780" height="1688" alt="Settings screen with AI model, feed interests, and tab toggles" loading="lazy" />
+        </div>
+      </article>
+    </section>
+
+    <section class="howto section" id="how-to" aria-labelledby="howto-heading">
+      <div class="wrap reveal">
+        <p class="eyebrow">Guide</p>
+        <h2 id="howto-heading">How to use every feature</h2>
+        <p class="lede">A quick reference for day-to-day use — the same workflows built into the app.</p>
+
+        <div class="howto__grid">
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> Scribs &amp; groups</h3>
+            <ol>
+              <li>Open the Scrib tab and tap + to create a note.</li>
+              <li>Use Edit to manage notes in bulk, or Sort to change list order.</li>
+              <li>Create a group from the group menu, then drag notes in or out.</li>
+              <li>Collapse groups you don’t need right now; expand when you’re ready.</li>
+              <li>Tap Done on a note to archive it under Completed.</li>
+            </ol>
+          </div>
+
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> Natural-language reminders</h3>
+            <ol>
+              <li>Allow notifications when iOS asks — reminders are scheduled locally on your phone.</li>
+              <li>Tap + and describe the task with a time phrase (e.g. “Call dentist tomorrow at 9 AM”).</li>
+              <li>Adjust the parsed time if needed, and optionally enable an earlier secondary alert.</li>
+              <li>From the list, tap the clock icon to reschedule.</li>
+              <li>Use Edit to delete reminders you no longer need.</li>
+            </ol>
+          </div>
+
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> Feed &amp; share extension</h3>
+            <ol>
+              <li>In Safari (or another app), open Share and choose Scrib Notes.</li>
+              <li>Return to the Feed tab — shared links and text appear as waiting items.</li>
+              <li>Tap a title to open the reader; images and page content can cache for offline-friendly reading.</li>
+              <li>Tap Read / Mark as Read to move the item to Done.</li>
+              <li>Use Edit to remove articles you don’t want to keep.</li>
+            </ol>
+          </div>
+
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> AI Generate</h3>
+            <ol>
+              <li>In Settings → AI Settings, add your Anthropic or OpenAI API key and choose a model.</li>
+              <li>Set Feed Interests (and optional custom topics) for the kinds of stories you want.</li>
+              <li>Optionally edit the AI Prompt Template — placeholders fill in today’s date, interests, and recent feed context.</li>
+              <li>On the Feed tab, tap AI Generate (sparkles). Generation only runs when you ask.</li>
+              <li>Read the digest in Feed; your scribs, groups, and reminders are not included in the AI prompt.</li>
+            </ol>
+          </div>
+
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> Done history &amp; undo</h3>
+            <ol>
+              <li>Open Done to review everything you’ve finished, grouped by calendar day.</li>
+              <li>Tap Undo to send a scrib back to Scrib, a reminder back to Reminders, or an article back to Feed.</li>
+              <li>Swipe to delete completed entries you don’t want to keep.</li>
+              <li>In Settings, Delete All Completed clears the whole history in one step.</li>
+            </ol>
+          </div>
+
+          <div class="howto-block">
+            <h3><span class="dot" aria-hidden="true"></span> Customize &amp; manage data</h3>
+            <ol>
+              <li>Toggle Scrib, Reminders, and Feed in Settings → Tab Bar (Done and Settings always stay).</li>
+              <li>Choose Main Screen for what opens after a cold start.</li>
+              <li>Check Statistics for tasks finished, reminders set, and articles read.</li>
+              <li>Delete All Scribs &amp; Reminders clears active notes and timed alerts.</li>
+              <li>Clear App Data wipes local stores, feed, article cache, AI keys, and pending notifications on this device.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band wrap reveal">
+      <img class="cta-band__logo" src="assets/logo-512.png" width="72" height="72" alt="" />
+      <h2>Start scribbling</h2>
+      <p class="lede">Free-form notes, smart reminders, read-later, and optional AI digests — kept on your iPhone.</p>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">
+          Download on the App Store
+        </a>
+        <a class="btn btn--ghost" href="privacy.html">Read the Privacy Policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div>
+        <a class="brand" href="#top">
+          <img src="assets/logo-nav.png" width="36" height="36" alt="" />
+          Scrib Notes
+        </a>
+        <p>Personal productivity for iPhone. Private by default.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-to">How to use</a></li>
+          <li><a href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; support</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><span>support@example.com</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <span>© <span id="year">2026</span> Scrib Notes</span>
+      <span>Available on iPhone · Made for focus, not feeds of ads</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
