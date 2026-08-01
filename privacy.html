@@ -49,11 +49,11 @@
 
   <main class="legal-page wrap">
     <h1>Privacy Policy for Scrib Notes</h1>
-    <p class="legal-meta">Last Updated: July 25, 2026</p>
+    <p class="legal-meta">Last Updated: July 31, 2026</p>
 
     <section>
       <h2>1. Introduction</h2>
-      <p>This Privacy Policy explains how Scrib Notes (“we,” “us,” or “the app”) handles information when you use Scrib Notes on iOS. Scrib Notes is designed so that your everyday notes, reminders, groups, feed items, and settings stay on your device. We do not run Scrib Notes user accounts, and we do not operate Scrib Notes servers that receive or store your note, reminder, or feed content.</p>
+      <p>This Privacy Policy explains how Scrib Notes (“we,” “us,” or “the app”) handles information when you use Scrib Notes on iOS. By downloading, accessing, or using the app, you acknowledge this Privacy Policy. Before you can use the app, Scrib Notes may ask you to confirm agreement to the Terms of Use and this Privacy Policy on your device; that confirmation is stored only on your device. Scrib Notes is designed so that your everyday notes, reminders, groups, feed items, and settings stay on your device. We do not run Scrib Notes user accounts, and we do not operate Scrib Notes servers that receive or store your note, reminder, or feed content.</p>
     </section>
 
     <section>
@@ -61,10 +61,11 @@
       <p>In plain terms:</p>
       <ul>
         <li>Most of your content is stored only on your iPhone (and related on-device App Group storage used by the Share extension and article cache).</li>
-        <li>Scrib Notes does not sell your data, show ads, or include third-party analytics or advertising SDKs.</li>
+        <li>Scrib Notes does not sell your personal information, show ads, or include third-party analytics or advertising SDKs.</li>
         <li>Reminders use local notifications on your device—not Scrib Notes push servers.</li>
         <li>AI Generate is optional. Only if you tap it and provide your own API key does Scrib Notes send a limited prompt (interests, custom topics, and recent Feed titles/links) to Anthropic or OpenAI.</li>
         <li>Opening shared article links may fetch those pages and images from the websites you shared.</li>
+        <li>If you email us or submit our feedback form, the information you choose to send is received by us (and, for the form, processed by Google).</li>
       </ul>
     </section>
 
@@ -75,79 +76,117 @@
         <li>Scribs: note text, creation time, and optional group membership.</li>
         <li>Groups: names, order, and collapsed/expanded state.</li>
         <li>Reminders: reminder text, primary scheduled time, optional secondary (earlier) time, and related identifiers.</li>
-        <li>Done / Completed: finished scribs, completed reminders, and feed items you mark as read.</li>
+        <li>Done / Completed: finished scribs, completed reminders, and feed items you mark as read (including enough metadata to undo or reopen where supported).</li>
         <li>Feed items: shared text and/or URLs, timestamps, and whether an item was AI-generated.</li>
-        <li>Cached article content for offline-friendly reading.</li>
-        <li>Feed interests, custom topics, preferences, and local statistics.</li>
+        <li>Cached article content: title, HTML body, source URL, downloaded images, and reading scroll position for offline reading.</li>
+        <li>Feed interests and custom topics used for AI Generate.</li>
+        <li>Preferences such as which tabs appear, which tab opens on launch, scrib sort order, selected AI provider/model, customizable AI prompt template, and API key labels (names)—not the secret key values themselves.</li>
+        <li>A local record that you agreed to the current Terms of Use and Privacy Policy (version/date only—not a Scrib Notes cloud account).</li>
+        <li>Local statistics such as tasks completed, reminders set, articles read, streaks, and related counters.</li>
       </ul>
     </section>
 
     <section>
       <h2>4. Where Data Is Stored</h2>
-      <p>On-device storage includes app Documents files and an App Group container used for the feed, Share extension, and article cache. API key secrets are stored in the iOS Keychain. Preferences are stored in UserDefaults. We do not have remote access to these stores.</p>
+      <p>On-device storage includes app Documents files (for example Reminders.json for active scribs, ScribGroups.json, alarms.json for active reminders, CompletedReminders.json, and statistics.json) and an App Group container (group.com.scribnotes) used for feed.json, the Share extension, and the offline article cache. API key secrets are stored in the iOS Keychain on your device. Preferences—including legal acceptance—are stored in UserDefaults on your device. We do not have remote access to these stores.</p>
     </section>
 
     <section>
       <h2>5. Information That May Leave Your Device</h2>
       <p>Scrib Notes does not upload your scribs, groups, reminders, completed items, statistics, or API keys to a Scrib Notes backend. Information may leave your device only in these cases:</p>
       <ul>
-        <li><strong>AI Generate (optional, user-initiated):</strong> When you tap AI Generate, Scrib Notes sends a request to Anthropic or OpenAI using the API key you stored. The prompt may include interests, custom topics, today’s date context, and recent Feed titles or URLs. Your scribs, groups, and reminders are not included.</li>
-        <li><strong>Article fetching:</strong> Opening a shared link may download the page and images from that third-party site.</li>
-        <li><strong>Opening links:</strong> Choosing an original article may open Safari or another browser.</li>
-        <li><strong>Apple / App Store:</strong> Distribution and updates are handled under Apple’s Privacy Policy.</li>
+        <li><strong>AI Generate (optional, user-initiated):</strong> When you tap AI Generate, Scrib Notes sends a request to the AI provider you selected—Anthropic (api.anthropic.com) or OpenAI (api.openai.com)—using the API key you stored. The request includes your chosen model and a prompt that may contain your selected interests, custom topics, today’s date context, and up to about ten recent Feed item titles or URLs (to avoid repeating stories). The provider may perform web searches on its systems. Scrib Notes does not include your scribs, groups, or reminders in that prompt. The resulting digest is saved on your device.</li>
+        <li><strong>Article fetching (when you open a shared link):</strong> Your device may download the page and related images from the third-party site so Scrib Notes can display a reader view offline.</li>
+        <li><strong>Opening links:</strong> Choosing to open an original article or an in-reader link may open Safari or another system browser and contact that website.</li>
+        <li><strong>Support email (optional, user-initiated):</strong> If you email <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>, the contents of your message (and any account identifiers Google or your mail provider associate with that email) are received by us to respond to your request.</li>
+        <li><strong>Feedback form (optional, user-initiated):</strong> If you submit our <a href="https://docs.google.com/forms/d/e/1FAIpQLSfp2koRnIbwOHLjXmas5I2OsohLA5BqbyiJl4gSjlP7NbgQYg/viewform" rel="noopener noreferrer" target="_blank">Google Form</a> to report bugs or request features, the information you enter is processed by Google and delivered to us. Google’s privacy policy applies to Google’s processing of form submissions.</li>
+        <li><strong>Apple / App Store:</strong> Scrib Notes is distributed through the App Store. Apple may collect information related to downloads, updates, and App Store operations under Apple’s Privacy Policy. Scrib Notes does not receive your Apple ID personal details from Apple for app login, because Scrib Notes has no Scrib Notes account system.</li>
       </ul>
     </section>
 
     <section>
       <h2>6. API Keys and AI Providers</h2>
-      <p>If you use AI Generate, you provide your own Anthropic or OpenAI API key. Keys are stored in the iOS Keychain and are sent only to the provider you selected when you generate content. Your relationship with those providers is governed by their terms and privacy policies.</p>
+      <p>If you use AI Generate, you provide your own Anthropic or OpenAI API key. Keys are stored in the iOS Keychain and are sent only to the provider you selected when you generate content. Key names/labels and model choices are stored locally as preferences. Your relationship with Anthropic or OpenAI (including billing, retention, and their use of prompts or search activity) is governed by those companies’ terms and privacy policies—not by Scrib Notes.</p>
     </section>
 
     <section>
       <h2>7. Notifications</h2>
-      <p>Reminders schedule and deliver alerts locally with Apple’s UserNotifications framework. Scrib Notes does not operate a remote push notification service.</p>
+      <p>If you use Reminders, iOS may ask for permission to show alerts, badges, and sounds. Notifications are scheduled and delivered locally with Apple’s UserNotifications framework. Scrib Notes does not operate a remote push notification service and does not send reminder content to Scrib Notes servers.</p>
     </section>
 
     <section>
       <h2>8. Share Extension</h2>
-      <p>The Scrib Notes Share extension lets you send text or web links from other apps into your Feed. Shared items are written into the on-device App Group feed store. The extension does not send that content to Scrib Notes servers.</p>
+      <p>The Scrib Notes Share extension lets you send text or web links from other apps into your Feed. Shared items are written into the on-device App Group feed store so the main Scrib Notes app can display them. The extension does not send that content to Scrib Notes servers.</p>
     </section>
 
     <section>
       <h2>9. What We Do Not Do</h2>
+      <p>Scrib Notes does not:</p>
       <ul>
         <li>Require creation of a Scrib Notes account or password.</li>
         <li>Sell your personal information.</li>
+        <li>Share your personal information for cross-context behavioral advertising.</li>
         <li>Show in-app advertising.</li>
-        <li>Include third-party advertising or analytics SDKs.</li>
-        <li>Provide cloud sync or an in-app export/backup product.</li>
+        <li>Include third-party advertising or analytics SDKs in the app.</li>
+        <li>Provide cloud sync or an in-app export/backup product (device backups you configure in iOS remain under your control).</li>
       </ul>
     </section>
 
     <section>
-      <h2>10. Managing and Deleting Your Data</h2>
+      <h2>10. How We Use Information on Device</h2>
+      <p>Information stored by Scrib Notes is used only to provide app features on your device—for example showing your lists, scheduling local reminders, rendering Feed articles, generating optional AI digests you request, remembering settings, and calculating on-device statistics. We do not use your on-device content for advertising profiles. Information you voluntarily send by email or feedback form is used only to respond to support, bug reports, or feature requests.</p>
+    </section>
+
+    <section>
+      <h2>11. Data Security</h2>
+      <p>Security of on-device data depends on your iPhone’s protections (passcode, Face ID/Touch ID, device encryption, and iOS Keychain for API keys). Scrib Notes does not add a separate Scrib Notes-account encryption layer beyond what iOS provides for app storage. Avoid storing highly sensitive secrets in notes or reminders. We cannot remotely access, recover, or decrypt your local Scrib Notes data.</p>
+    </section>
+
+    <section>
+      <h2>12. Managing and Deleting Your Data</h2>
+      <p>You can control your data inside Scrib Notes:</p>
       <ul>
-        <li>Delete individual scribs, groups, reminders, feed items, or Done entries in the app.</li>
+        <li>Delete individual scribs, groups, reminders, feed items, or Done entries.</li>
+        <li>Mark items done or mark Feed items as read (moves them to Done; undo may restore them).</li>
         <li>Settings → Delete All Completed removes completed history.</li>
-        <li>Settings → Delete All Scribs &amp; Reminders removes active scribs, groups, and timed reminders.</li>
-        <li>Settings → Clear App Data removes local stores, feed data, article caches, statistics, AI preferences, Keychain API keys used by Scrib Notes, and clears local notifications.</li>
-        <li>Uninstalling Scrib Notes removes the app’s data under normal iOS behavior.</li>
+        <li>Settings → Delete All Scribs &amp; Reminders removes active scribs, groups, and timed reminders and cancels related local notifications.</li>
+        <li>Settings → Clear App Data removes local document stores, feed data, article caches, statistics, AI preferences/interests, and Keychain API keys used by Scrib Notes, and clears pending/delivered local notifications for the app.</li>
+        <li>Deleting an API key removes that secret from Keychain.</li>
+        <li>Uninstalling Scrib Notes removes the app’s data from your device under normal iOS behavior. Because Scrib Notes does not keep a cloud copy of your content, uninstalling also means that content is gone unless you have your own device backup.</li>
+        <li>To request deletion of information you previously sent by email or feedback form (to the extent we still retain it), contact <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>.</li>
       </ul>
     </section>
 
     <section>
-      <h2>11. Children</h2>
-      <p>Scrib Notes is not directed to children under 13, and we do not knowingly collect personal information from children under 13 through Scrib Notes accounts—because Scrib Notes has no account registration.</p>
+      <h2>13. Children</h2>
+      <p>Scrib Notes is not directed to children under 13, and we do not knowingly collect personal information from children under 13 through Scrib Notes accounts—because Scrib Notes has no Scrib Notes account registration. If you believe a child has provided information inappropriately through optional third-party AI services or support channels, contact that provider and us at the email below.</p>
     </section>
 
     <section>
-      <h2>12. Changes</h2>
-      <p>We may update this Privacy Policy. The “Last Updated” date at the top will change when we do. Continued use after an update means you accept the revised policy.</p>
+      <h2>14. International Users</h2>
+      <p>Scrib Notes is offered from the United States. If you use the app from another country, you understand that optional AI Generate, website fetches, email, and Google Forms contact servers that may be located outside your country, subject to those providers’ and websites’ practices.</p>
     </section>
 
     <section>
-      <h2>13. Contact Us</h2>
-      <p>Questions about this Privacy Policy: <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>.</p>
+      <h2>15. Your Privacy Rights (California and Other U.S. States)</h2>
+      <p>Depending on where you live, U.S. state privacy laws (including the California Consumer Privacy Act as amended by the CPRA) may give you rights regarding personal information. Because Scrib Notes stores your notes, reminders, feed, and settings on your device and does not operate a Scrib Notes cloud account for that content, most app data is controlled directly by you on your iPhone.</p>
+      <ul>
+        <li><strong>Categories we may process:</strong> (a) on-device app content and preferences described above; (b) limited prompt content sent to AI providers only if you use AI Generate; (c) page/image data fetched from sites you open; (d) information you voluntarily include in email or feedback-form submissions; (e) information Apple collects related to App Store distribution under Apple’s policies.</li>
+        <li>We do not sell personal information, and we do not share personal information for cross-context behavioral advertising.</li>
+        <li><strong>Right to know / access / delete / correct:</strong> Use in-app deletion tools (including Clear App Data) and uninstall to manage on-device data. For support email or feedback submissions we retain, email <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a> to request access, correction, or deletion. We will respond as required by applicable law.</li>
+        <li>We will not discriminate against you for exercising privacy rights available under applicable law.</li>
+        <li>If you are a California resident and have questions about these rights, contact <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>16. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy to reflect product, legal, or operational changes. The “Last Updated” date at the top will change when we do. The updated policy applies when it is available in the app and on the Scrib Notes website. Continued use after an update means you accept the revised policy.</p>
+    </section>
+
+    <section>
+      <h2>17. Contact Us</h2>
+      <p>Questions about this Privacy Policy: <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>, or through support options on Scrib Notes’ Apple App Store listing. To report bugs or request features, use our <a href="https://docs.google.com/forms/d/e/1FAIpQLSfp2koRnIbwOHLjXmas5I2OsohLA5BqbyiJl4gSjlP7NbgQYg/viewform" rel="noopener noreferrer" target="_blank">feedback form</a>.</p>
     </section>
   </main>
 
