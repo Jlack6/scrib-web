@@ -49,7 +49,7 @@
 
   <main class="legal-page wrap">
     <h1>Privacy Policy for Scrib Notes</h1>
-    <p class="legal-meta">Last Updated: July 31, 2026</p>
+    <p class="legal-meta">Last Updated: August 6, 2026</p>
 
     <section>
       <h2>1. Introduction</h2>
@@ -75,20 +75,21 @@
       <ul>
         <li>Scribs: note text, creation time, and optional group membership.</li>
         <li>Groups: names, order, and collapsed/expanded state.</li>
-        <li>Reminders: reminder text, primary scheduled time, optional secondary (earlier) time, and related identifiers.</li>
+        <li>Reminders: reminder text, primary scheduled time, optional secondary (earlier) time, optional remind-until-done setting, and related identifiers.</li>
         <li>Done / Completed: finished scribs, completed reminders, and feed items you mark as read (including enough metadata to undo or reopen where supported).</li>
         <li>Feed items: shared text and/or URLs, timestamps, and whether an item was AI-generated.</li>
         <li>Cached article content: title, HTML body, source URL, downloaded images, and reading scroll position for offline reading.</li>
         <li>Feed interests and custom topics used for AI Generate.</li>
-        <li>Preferences such as which tabs appear, which tab opens on launch, scrib sort order, selected AI provider/model, customizable AI prompt template, and API key labels (names)—not the secret key values themselves.</li>
+        <li>Preferences such as which tabs appear, which tab opens on launch, scrib sort order, article reader page theme, selected AI provider/model, customizable AI prompt template, and API key labels (names)—not the secret key values themselves.</li>
         <li>A local record that you agreed to the current Terms of Use and Privacy Policy (version/date only—not a Scrib Notes cloud account).</li>
         <li>Local statistics such as tasks completed, reminders set, articles read, streaks, and related counters.</li>
+        <li>Local App Store review-prompt counters (for example how many items you have created and whether an automatic rating prompt has already been shown), stored on your device only and used to decide when to present Apple’s rating UI.</li>
       </ul>
     </section>
 
     <section>
       <h2>4. Where Data Is Stored</h2>
-      <p>On-device storage includes app Documents files (for example Reminders.json for active scribs, ScribGroups.json, alarms.json for active reminders, CompletedReminders.json, and statistics.json) and an App Group container (group.com.scribnotes) used for feed.json, the Share extension, and the offline article cache. API key secrets are stored in the iOS Keychain on your device. Preferences—including legal acceptance—are stored in UserDefaults on your device. We do not have remote access to these stores.</p>
+      <p>On-device storage includes app Documents files (for example Reminders.json for active scribs, ScribGroups.json, alarms.json for active reminders, CompletedReminders.json, and statistics.json) and an App Group container (group.com.scribnotes) used for feed.json, the Share extension, the offline article cache, and local App Store review-prompt counters. API key secrets are stored in the iOS Keychain on your device. Preferences—including legal acceptance and article reader theme—are stored in UserDefaults on your device. We do not have remote access to these stores.</p>
     </section>
 
     <section>
@@ -100,7 +101,7 @@
         <li><strong>Opening links:</strong> Choosing to open an original article or an in-reader link may open Safari or another system browser and contact that website.</li>
         <li><strong>Support email (optional, user-initiated):</strong> If you email <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>, the contents of your message (and any account identifiers Google or your mail provider associate with that email) are received by us to respond to your request.</li>
         <li><strong>Feedback form (optional, user-initiated):</strong> If you submit our <a href="https://docs.google.com/forms/d/e/1FAIpQLSfp2koRnIbwOHLjXmas5I2OsohLA5BqbyiJl4gSjlP7NbgQYg/viewform" rel="noopener noreferrer" target="_blank">Google Form</a> to report bugs or request features, the information you enter is processed by Google and delivered to us. Google’s privacy policy applies to Google’s processing of form submissions.</li>
-        <li><strong>Apple / App Store:</strong> Scrib Notes is distributed through the App Store. Apple may collect information related to downloads, updates, and App Store operations under Apple’s Privacy Policy. Scrib Notes does not receive your Apple ID personal details from Apple for app login, because Scrib Notes has no Scrib Notes account system.</li>
+        <li><strong>Apple / App Store:</strong> Scrib Notes is distributed through the App Store. Apple may collect information related to downloads, updates, and App Store operations under Apple’s Privacy Policy. When you choose Rate Scrib Notes in Settings, or when the app optionally presents Apple’s in-app rating prompt after you create enough items, Apple’s StoreKit rating interface may appear; any rating or review you submit is handled by Apple under Apple’s Privacy Policy. Scrib Notes stores only local counters on your device to time that prompt—it does not send those counters to Scrib Notes servers. Scrib Notes does not receive your Apple ID personal details from Apple for app login, because Scrib Notes has no Scrib Notes account system.</li>
       </ul>
     </section>
 
@@ -134,7 +135,7 @@
 
     <section>
       <h2>10. How We Use Information on Device</h2>
-      <p>Information stored by Scrib Notes is used only to provide app features on your device—for example showing your lists, scheduling local reminders, rendering Feed articles, generating optional AI digests you request, remembering settings, and calculating on-device statistics. We do not use your on-device content for advertising profiles. Information you voluntarily send by email or feedback form is used only to respond to support, bug reports, or feature requests.</p>
+      <p>Information stored by Scrib Notes is used only to provide app features on your device—for example showing your lists, scheduling local reminders, rendering Feed articles with your chosen reader theme, generating optional AI digests you request, remembering settings, calculating on-device statistics, and deciding when to show Apple’s optional in-app rating prompt. We do not use your on-device content for advertising profiles. Information you voluntarily send by email or feedback form is used only to respond to support, bug reports, or feature requests.</p>
     </section>
 
     <section>
@@ -150,7 +151,7 @@
         <li>Mark items done or mark Feed items as read (moves them to Done; undo may restore them).</li>
         <li>Settings → Delete All Completed removes completed history.</li>
         <li>Settings → Delete All Scribs &amp; Reminders removes active scribs, groups, and timed reminders and cancels related local notifications.</li>
-        <li>Settings → Clear App Data removes local document stores, feed data, article caches, statistics, AI preferences/interests, and Keychain API keys used by Scrib Notes, and clears pending/delivered local notifications for the app.</li>
+        <li>Settings → Clear App Data removes local document stores, feed data, article caches, statistics, AI preferences/interests, Keychain API keys used by Scrib Notes, tab and reader-theme preferences, local App Store review-prompt counters, and pending/delivered local notifications for the app.</li>
         <li>Deleting an API key removes that secret from Keychain.</li>
         <li>Uninstalling Scrib Notes removes the app’s data from your device under normal iOS behavior. Because Scrib Notes does not keep a cloud copy of your content, uninstalling also means that content is gone unless you have your own device backup.</li>
         <li>To request deletion of information you previously sent by email or feedback form (to the extent we still retain it), contact <a href="mailto:scribnotesapp@gmail.com">scribnotesapp@gmail.com</a>.</li>
