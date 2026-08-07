@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Scrib Notes — Notes that stay organized</title>
-  <meta name="description" content="Scrib Notes is a private iPhone productivity app for notes, natural-language reminders, a read-later feed with AI digests, and a Done history — all on your device." />
+  <meta name="description" content="Scrib Notes is a private iPhone productivity app for grouped notes, natural-language reminders with daily-until-done and early alerts, a read-later feed with AI digests, and a Done history — all on your device." />
   <meta name="theme-color" content="#eef3f0" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -61,7 +61,7 @@
             <span class="hero__brand-name">Scrib Notes</span>
           </div>
           <h1>Notes that stay organized</h1>
-          <p class="lede">Groups, natural-language reminders, a read-later feed, and Done — private on your iPhone.</p>
+          <p class="lede">Groups, natural-language reminders with a days-until countdown, a read-later feed, and Done — private on your iPhone.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" id="download" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">
               Download on the App Store
@@ -104,7 +104,7 @@
             <svg viewBox="0 0 24 24"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>
           </span>
           <strong>Reminders</strong>
-          <span>Timed alerts</span>
+          <span>Timed &amp; daily</span>
         </a>
         <a class="tab-chip" href="#done">
           <span class="tab-chip__icon" aria-hidden="true">
@@ -139,15 +139,15 @@
           <ol class="how-list">
             <li>
               <span class="how-list__step">1</span>
-              <p><strong>Add a note</strong>Tap the blue + button, write your scrib, and save. Notes show a timestamp and sort newest-first by default.</p>
+              <p><strong>Add a note</strong>Tap + and choose New Scrib. Notes show a timestamp and sort Newest First by default (or switch to Oldest First).</p>
             </li>
             <li>
               <span class="how-list__step">2</span>
-              <p><strong>Organize with groups</strong>Create named groups like Weekend Plans or Work. Drag notes between groups, or drop them in Ungrouped.</p>
+              <p><strong>Organize with groups</strong>Create a New Group, drag notes in or out, drop them in Ungrouped, or use Group options to rename, delete, or Mark All Done.</p>
             </li>
             <li>
               <span class="how-list__step">3</span>
-              <p><strong>Finish in one tap</strong>Hit Done on any note to send it to the Done tab. Use Sort and Edit when you need to reorder or clean up.</p>
+              <p><strong>Finish in one tap</strong>Hit Done on any note to send it to the Done tab. Use Edit to select and clean up in bulk.</p>
             </li>
           </ol>
         </div>
@@ -160,24 +160,24 @@
         <div class="feature__copy">
           <p class="eyebrow">Reminders</p>
           <h2>Reminders that understand you</h2>
-          <p class="lede">Type naturally — or fine-tune the time anytime.</p>
+          <p class="lede">Type naturally, nudge early, or repeat daily until done.</p>
           <ol class="how-list">
             <li>
               <span class="how-list__step">1</span>
-              <p><strong>Write what and when</strong>Tap + and type something like “Pick up groceries at 5 PM.” Scrib Notes parses natural language phrases such as “tomorrow at 9 AM” or “in 30 minutes.”</p>
+              <p><strong>Write what and when</strong>Tap + and type something like “Pick up groceries tomorrow at 5 PM.” Scrib Notes parses phrases such as “tomorrow at 9 AM,” “in 30 minutes,” or “next Friday at 3.”</p>
             </li>
             <li>
               <span class="how-list__step">2</span>
-              <p><strong>Add an early alert</strong>Optionally schedule a secondary reminder before the main time so you get a heads-up.</p>
+              <p><strong>Daily or early alerts</strong>Turn on Remind me until done for a daily local notification until you finish, and optionally Add an earlier reminder for a heads-up.</p>
             </li>
             <li>
               <span class="how-list__step">3</span>
-              <p><strong>Reschedule or finish</strong>Tap the clock to change the time. Tap Done when you’re finished — alerts stay on your device via local notifications.</p>
+              <p><strong>See the countdown, then finish</strong>Upcoming items show how many days until they’re due (or Past due when late). Tap the clock to reschedule, or Done when you’re finished — alerts stay on your device.</p>
             </li>
           </ol>
         </div>
         <div class="feature__shot">
-          <img src="assets/screenshots/reminders.png" width="780" height="1688" alt="Reminders tab with natural language tasks and early alert tags" loading="lazy" />
+          <img src="assets/screenshots/reminders.png" width="780" height="1688" alt="Reminders tab with natural language tasks, early alert tags, and days-until labels" loading="lazy" />
         </div>
       </article>
 
@@ -218,11 +218,11 @@
             </li>
             <li>
               <span class="how-list__step">2</span>
-              <p><strong>Read offline-friendly</strong>Tap an article to open the in-app reader. When you’re done, Mark as Read moves it to Done.</p>
+              <p><strong>Read offline-friendly</strong>Tap an article to open the in-app reader (with your chosen page theme). When you’re done, tap Read to move it to Done.</p>
             </li>
             <li>
               <span class="how-list__step">3</span>
-              <p><strong>AI Generate (optional)</strong>Tap the sparkles control to build a digest from your Feed interests. You supply your own Claude or ChatGPT API key — notes and reminders stay out of the prompt.</p>
+              <p><strong>AI Generate (optional)</strong>Tap AI Generate (sparkles) for an interest-based digest. You supply your own Claude or ChatGPT API key — scribs and reminders stay out of the prompt.</p>
             </li>
           </ol>
         </div>
@@ -235,19 +235,19 @@
         <div class="feature__copy">
           <p class="eyebrow">Settings</p>
           <h2>Your tabs, your keys, your data</h2>
-          <p class="lede">Tune AI, feed interests, and which tabs appear.</p>
+          <p class="lede">Tune AI, reader theme, tabs, and local data.</p>
           <ol class="how-list">
             <li>
               <span class="how-list__step">1</span>
-              <p><strong>AI Settings</strong>Choose Claude or ChatGPT, pick a model, and store API keys in the iOS Keychain. Customize the AI prompt template if you want.</p>
+              <p><strong>AI Settings</strong>Choose Claude or ChatGPT, pick a model, and manage API keys in the iOS Keychain. Customize the AI Prompt Template if you want.</p>
             </li>
             <li>
               <span class="how-list__step">2</span>
-              <p><strong>Feed interests</strong>Toggle topics like Technology or Business, or add custom topics used when you tap AI Generate.</p>
+              <p><strong>Feed &amp; reader</strong>Set Feed Interests (plus custom topics) for AI Generate, and choose an Article Reader Page Theme — White, Sepia, Gray, or Black.</p>
             </li>
             <li>
               <span class="how-list__step">3</span>
-              <p><strong>Tabs &amp; cleanup</strong>Show or hide Scrib, Reminders, and Feed. Pick your main launch screen. Delete completed items or clear all local app data when you need a reset.</p>
+              <p><strong>Tabs &amp; cleanup</strong>Show or hide Scrib, Reminders, and Feed. Pick your Main Screen. Delete completed items, clear active scribs and reminders, or wipe all local app data.</p>
             </li>
           </ol>
         </div>
@@ -267,11 +267,11 @@
           <div class="howto-block">
             <h3><span class="dot" aria-hidden="true"></span> Scribs &amp; groups</h3>
             <ol>
-              <li>Open the Scrib tab and tap + to create a note.</li>
-              <li>Use Edit to manage notes in bulk, or Sort to change list order.</li>
-              <li>Create a group from the group menu, then drag notes in or out.</li>
+              <li>Open the Scrib tab, tap +, and choose New Scrib or New Group.</li>
+              <li>Use Sort for Newest First or Oldest First, or Edit to select and drag notes in bulk.</li>
+              <li>Drag notes into groups, drop them in Ungrouped, or use Group options to rename, delete, or Mark All Done.</li>
               <li>Collapse groups you don’t need right now; expand when you’re ready.</li>
-              <li>Tap Done on a note to archive it under Completed.</li>
+              <li>Tap Done on a note to archive it under the Done tab (Completed list).</li>
             </ol>
           </div>
 
@@ -280,9 +280,9 @@
             <ol>
               <li>Allow notifications when iOS asks — reminders are scheduled locally on your phone.</li>
               <li>Tap + and describe the task with a time phrase (e.g. “Call dentist tomorrow at 9 AM”).</li>
-              <li>Adjust the parsed time if needed, and optionally enable an earlier secondary alert.</li>
-              <li>From the list, tap the clock icon to reschedule.</li>
-              <li>Use Edit to delete reminders you no longer need.</li>
+              <li>Adjust the When picker if needed. Optionally enable Remind me until done (daily alerts) and Add an earlier reminder.</li>
+              <li>In the list, check days until (or Past due), and tap the clock icon to reschedule.</li>
+              <li>Tap Done when finished, or use Edit to delete reminders you no longer need.</li>
             </ol>
           </div>
 
@@ -291,8 +291,8 @@
             <ol>
               <li>In Safari (or another app), open Share and choose Scrib Notes.</li>
               <li>Return to the Feed tab — shared links and text appear as waiting items.</li>
-              <li>Tap a title to open the reader; images and page content can cache for offline-friendly reading.</li>
-              <li>Tap Read / Mark as Read to move the item to Done.</li>
+              <li>Tap a title to open the reader; page content and images can cache for offline-friendly reading.</li>
+              <li>Tap Read to move the item to Done (accessibility label: Mark as Read).</li>
               <li>Use Edit to remove articles you don’t want to keep.</li>
             </ol>
           </div>
@@ -300,9 +300,9 @@
           <div class="howto-block">
             <h3><span class="dot" aria-hidden="true"></span> AI Generate</h3>
             <ol>
-              <li>In Settings → AI Settings, add your Anthropic or OpenAI API key and choose a model.</li>
+              <li>In Settings → AI Settings, manage Anthropic or OpenAI API keys and choose a model.</li>
               <li>Set Feed Interests (and optional custom topics) for the kinds of stories you want.</li>
-              <li>Optionally edit the AI Prompt Template — placeholders fill in today’s date, interests, and recent feed context.</li>
+              <li>Optionally edit the AI Prompt Template — placeholders fill in today’s date, interests, and recent feed titles.</li>
               <li>On the Feed tab, tap AI Generate (sparkles). Generation only runs when you ask.</li>
               <li>Read the digest in Feed; your scribs, groups, and reminders are not included in the AI prompt.</li>
             </ol>
@@ -323,9 +323,9 @@
             <ol>
               <li>Toggle Scrib, Reminders, and Feed in Settings → Tab Bar (Done and Settings always stay).</li>
               <li>Choose Main Screen for what opens after a cold start.</li>
-              <li>Check Statistics for tasks finished, reminders set, and articles read.</li>
-              <li>Delete All Scribs &amp; Reminders clears active notes and timed alerts.</li>
-              <li>Clear App Data wipes local stores, feed, article cache, AI keys, and pending notifications on this device.</li>
+              <li>Under Article Reader, set Page Theme to White, Sepia, Gray, or Black.</li>
+              <li>Check Statistics for tasks finished, reminders set, articles read, and streaks.</li>
+              <li>Delete All Scribs &amp; Reminders, or Clear App Data to wipe local stores, feed, article cache, AI keys, and pending notifications on this device.</li>
             </ol>
           </div>
         </div>
@@ -335,7 +335,7 @@
     <section class="cta-band wrap reveal">
       <img class="cta-band__logo" src="assets/logo-512.png" width="72" height="72" alt="" />
       <h2>Start scribbling</h2>
-      <p class="lede">Free-form notes, smart reminders, read-later, and optional AI digests — kept on your iPhone.</p>
+      <p class="lede">Free-form notes, smart reminders with daily-until-done, read-later, and optional AI digests — kept on your iPhone.</p>
       <div class="cta-band__actions">
         <a class="btn btn--primary" href="https://apps.apple.com/us/app/scrib-notes/id6476118347" rel="noopener noreferrer">
           Download on the App Store
